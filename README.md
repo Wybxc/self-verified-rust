@@ -1,5 +1,13 @@
 # Self-verified Rust
 
+> [!IMPORTANT]
+> Development has moved to [Wybxc/Alaya](https://github.com/Wybxc/Alaya).
+> Run `cargo alaya` there. See the [Rust examples](https://github.com/Wybxc/Alaya/tree/main/examples),
+> [models and contracts](https://github.com/Wybxc/Alaya/blob/main/docs/programs/models.md)
+> and [program verifier](https://github.com/Wybxc/Alaya/tree/main/svr).
+> The [merge](https://github.com/Wybxc/Alaya/commit/d7ed3fe97f6c1adb04e77ec1e187f8252ce8eaf9) preserves this repository's history.
+> The instructions below describe the standalone checkout and its pinned Alaya revision.
+
 This workspace studies how a Rust proof tool can use theorems about its
 own implementation. The program runs in ordinary Rust. An independent
 Lean process checks the source link, execution results, required
@@ -60,7 +68,7 @@ lake env .lake/build/bin/svr-proof --profile zero check --no-search out/add.json
 
 The CLI checks an elaborated program. The installed theorem also fixes the
 mathematical target independently and uses a canonical evidence reader.
-The [language guide](https://github.com/Wybxc/Alaya/blob/main/docs/language.md)
+The [language guide](https://github.com/Wybxc/Alaya/blob/dd024b4b725f8b2d96759e71686995bbd68614c5/docs/language.md)
 covers the syntax and [proof guarantees](docs/completeness.md) describe
 exactly which source forms have a construction theorem.
 

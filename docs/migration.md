@@ -8,10 +8,10 @@ both manifests and lockfiles in one change.
 
 | Layer | Owner and implementation |
 | --- | --- |
-| Mathematical definitions and goal descriptors | Alaya's [`logic` and `goal` attributes](https://github.com/Wybxc/Alaya/tree/main/rust/alaya-macros) |
-| Rust module capture, name resolution, inference, scoped proof programs | [`alaya::language`](https://github.com/Wybxc/Alaya/tree/main/rust/alaya/src/language) |
-| Generic tactics, solver requests, cache keys, certificates and quotation | [Alaya Rust API](https://github.com/Wybxc/Alaya/blob/main/docs/rust.md) |
-| Permissions, obligation generation, independent review and exact source recovery | [`Alaya.Language`](https://github.com/Wybxc/Alaya/tree/main/Alaya/Language) |
+| Mathematical definitions and goal descriptors | Alaya's [`logic` and `goal` attributes](https://github.com/Wybxc/Alaya/tree/dd024b4b725f8b2d96759e71686995bbd68614c5/rust/alaya-macros) |
+| Rust module capture, name resolution, inference, scoped proof programs | [`alaya::language`](https://github.com/Wybxc/Alaya/tree/dd024b4b725f8b2d96759e71686995bbd68614c5/rust/alaya/src/language) |
+| Generic tactics, solver requests, cache keys, certificates and quotation | [Alaya Rust API](https://github.com/Wybxc/Alaya/blob/dd024b4b725f8b2d96759e71686995bbd68614c5/docs/rust.md) |
+| Permissions, obligation generation, independent review and exact source recovery | [`Alaya.Language`](https://github.com/Wybxc/Alaya/tree/dd024b4b725f8b2d96759e71686995bbd68614c5/Alaya/Language) |
 | Choice of interpreted profile | [SVR entry point](../ProofMain.lean), [STLC](../Svr/Stlc/Profile.lean), [trees](../Svr/Tree/Registry.lean) and implementation laws |
 | Trait selection, value projections and ownership | [SVR specifications](models.md), the [Rust declarations](../crates/spec) and [Lean interpretations](../Svr/Model) |
 | Rust source correspondence, execution, ownership and resources | [Runtime](../Svr/Runtime), [transform](../Svr/Transform), [borrowing](../Svr/Borrow) and [effects](../Svr/Proof) |
@@ -27,7 +27,7 @@ result. The [explicit client](../crates/limit-client/src/direct.rs) passes
 proofs directly. Its [search-assisted counterpart](../crates/limit-client/src/proofs.rs)
 uses `auto()` at specific argument positions under the same convention.
 
-The shared [header](https://github.com/Wybxc/Alaya/blob/main/Alaya/Language/Interface.lean)
+The shared [header](https://github.com/Wybxc/Alaya/blob/dd024b4b725f8b2d96759e71686995bbd68614c5/Alaya/Language/Interface.lean)
 has one list of laws. The producer cannot mark its own proof as an
 executable contract. [The verifier](../Svr/Link/Public.lean) chooses the
 runtime laws after checking the profile and the exact public declarations.

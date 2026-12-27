@@ -11,7 +11,7 @@ jobs before landing changes across the execution and public API boundary.
 | Mathematical proof | `lake env python3 scripts/books.py`, then the corresponding Lean root | The author's program or closed proof differs from the installed inputs |
 | Borrowing | `python3 scripts/m3.py` | The client changed across providers, or an execution or resource law failed |
 | Cross-crate dependency | `bash scripts/verify.sh links` | Stale evidence, public dependency, or return operand |
-| Shared proof language | [Alaya's focused tests](https://github.com/Wybxc/Alaya/blob/main/docs/testing.md) | A pure inference, permission, replay or source-reading error |
+| Shared proof language | [Alaya's focused tests](https://github.com/Wybxc/Alaya/blob/dd024b4b725f8b2d96759e71686995bbd68614c5/docs/testing.md) | A pure inference, permission, replay or source-reading error |
 
 ## Default checks
 

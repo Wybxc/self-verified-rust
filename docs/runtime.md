@@ -40,7 +40,7 @@ The checked chain is
   [Correct.lean](../Svr/Runtime/Correct.lean) checks this proof against the
   independently written target `model_sound` and inspects actual proof terms
   along the path to `correct`. The original model derivation has its
-  own [independent upstream replay](https://github.com/Wybxc/Alaya/blob/main/AlayaTest/ModelReplay.lean).
+  own [independent upstream replay](https://github.com/Wybxc/Alaya/blob/dd024b4b725f8b2d96759e71686995bbd68614c5/AlayaTest/ModelReplay.lean).
 * `correct` proves both source linkage and refinement. For every valid input
   and every normal return, the output is representable and has the same
   evaluation for **every** environment. `total` and `deterministic` apply

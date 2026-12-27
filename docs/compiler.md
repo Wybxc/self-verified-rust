@@ -6,9 +6,9 @@ the identities of the Rust declarations that remain after expansion.
 
 | Input | Owner | Result |
 | --- | --- | --- |
-| Proof module, `proof!` and `exists!` | [Alaya language](https://github.com/Wybxc/Alaya/tree/main/rust/alaya/src/language) | A scoped proof program with explicit obligations |
+| Proof module, `proof!` and `exists!` | [Alaya language](https://github.com/Wybxc/Alaya/tree/dd024b4b725f8b2d96759e71686995bbd68614c5/rust/alaya/src/language) | A scoped proof program with explicit obligations |
 | `#[model]`, `#[predicate]` and `#[spec]` | [Specification macros](../crates/spec-macros/src) | Trait signatures, resource descriptions, mathematical bodies and executable methods |
-| Mathematical names, binders, operators and applications | [Alaya math](https://github.com/Wybxc/Alaya/blob/main/rust/alaya/src/math.rs) | Types and terms in the chosen catalog |
+| Mathematical names, binders, operators and applications | [Alaya math](https://github.com/Wybxc/Alaya/blob/dd024b4b725f8b2d96759e71686995bbd68614c5/rust/alaya/src/math.rs) | Types and terms in the chosen catalog |
 | Concrete types, trait dispatch, calls and return operands | [Compiler adapter](../compiler/driver.rs) | A comparison of typed Rust bindings with the selected declarations |
 | Meaning and proof | [Lean interpreters](../Svr/Model) | Theorems about the checked fragments and the linked implementations |
 

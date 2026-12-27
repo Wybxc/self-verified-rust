@@ -97,7 +97,7 @@ rejects implementations that add their own clauses.
 Rust checks each ghost member's signature. Alaya's mathematical front end
 elaborates the selected bodies and the trait clause. Lean checks the trait,
 implementation, member, result kind and callee identities and interprets the
-definitions with [`Library.interpret`](https://github.com/Wybxc/Alaya/blob/main/Alaya/Spec/Definition.lean).
+definitions with [`Library.interpret`](https://github.com/Wybxc/Alaya/blob/dd024b4b725f8b2d96759e71686995bbd68614c5/Alaya/Spec/Definition.lean).
 The interpreter checks declarations in dependency order. The provider still
 has to establish the resulting formula for its actual execution. Changing
 the target, confusing the two traits or supplying the first-field provider
